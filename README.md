@@ -10,6 +10,12 @@ Servidor [MCP](https://modelcontextprotocol.io) que deixa o Claude (ou qualquer 
 
 <p align="center"><img src="docs/images/fluxo-leitura.svg" alt="Do pedido ao dado da Stripe" width="90%"></p>
 
+## Por que eu fiz este MCP
+
+| Problema | Solução |
+|---|---|
+| Para saber se a assinatura de um cliente do meu SaaS foi paga, ou se os webhooks chegaram, eu precisava abrir o painel da Stripe. | Servidor só de leitura (o cliente da API só faz GET), com busca pela referência que o próprio app grava nos metadados. |
+
 ## Ferramentas
 
 | Ferramenta | O que faz |
